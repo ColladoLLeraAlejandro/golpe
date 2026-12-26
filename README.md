@@ -1,6 +1,6 @@
 # El golpe
 
-Un juego de ladrones para dos, en el navegador. La abuela cumple ochenta y no va a faltar de nada: ocho golpes y una fiesta, para jugar juntos en el mismo ordenador o cada uno en su casa, con mando o con teclado.
+Un juego de ladrones para dos, en el navegador. La abuela cumple ochenta y no va a faltar de nada: seis capítulos de golpes, para jugar juntos en el mismo ordenador o cada uno en su casa, con mando o con teclado.
 
 **[Jugar](https://colladolleraalejandro.github.io/golpe/)**
 
